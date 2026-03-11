@@ -1,0 +1,186 @@
+/* ── COLOR VARIABLES ── */
+body {
+  --bg:       #0f0e0c;
+  --surface:  #1a1916;
+  --border:   #2e2c28;
+  --gold:     #c9a84c;
+  --gold-dim: #8a6e2f;
+  --text:     #e8e4dc;
+  --muted:    #7a756a;
+  --danger:   #c0392b;
+  --success:  #27ae60;
+
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* ── TOP BAR ── */
+.top-bar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+}
+.top-bar h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  color: var(--gold);
+  margin: 0;
+}
+
+/* ── TABS ── */
+.nav-tabs {
+  border-bottom: 1px solid var(--border);
+  padding: 1.2rem 2rem 0;
+  gap: .25rem;
+}
+.nav-tabs .nav-item .nav-link {
+  font-family: 'DM Sans', sans-serif;
+  font-size: .88rem;
+  font-weight: 500;
+  color: var(--muted);
+  border: 1px solid transparent;
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+  padding: .55rem 1.2rem;
+  transition: color .2s, background .2s;
+  background: transparent;
+}
+.nav-tabs .nav-item .nav-link:hover {
+  color: var(--gold);
+  background: rgba(201,168,76,.07);
+}
+.nav-tabs .nav-item .nav-link.active {
+  color: var(--gold);
+  background: var(--surface);
+  border-color: var(--border);
+  border-bottom-color: var(--surface);
+}
+
+/* ── MAIN CONTENT ── */
+.main { padding: 2rem; }
+
+/* ── CARDS ── */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.card-header {
+  background: transparent;
+  border-bottom: 1px solid var(--border);
+  padding: .9rem 1.25rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  color: var(--gold);
+}
+
+/* ── FORM ELEMENTS ── */
+.form-label {
+  font-size: .75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--muted);
+  margin-bottom: .35rem;
+}
+.form-control,
+.form-select {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 6px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .9rem;
+  transition: border-color .2s;
+}
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(201,168,76,.15);
+}
+.form-control::placeholder { color: var(--muted); }
+.form-select option         { background: var(--surface); }
+
+/* ── BUTTONS ── */
+.btn {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  font-size: .83rem;
+  border-radius: 6px;
+  transition: opacity .2s, transform .15s;
+}
+.btn:hover  { opacity: .88; transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+.btn-gold {
+  background: var(--gold);
+  color: #0f0e0c;
+  border: none;
+}
+.btn-outline-gold {
+  background: transparent;
+  border: 1px solid var(--gold-dim);
+  color: var(--gold);
+}
+.btn-outline-gold:hover {
+  background: rgba(201,168,76,.1);
+  color: var(--gold);
+}
+.btn-edit {
+  background: #d68910;
+  color: #0f0e0c;
+  border: none;
+  font-size: .78rem;
+  padding: .3rem .75rem;
+}
+.btn-del {
+  background: var(--danger);
+  color: #fff;
+  border: none;
+  font-size: .78rem;
+  padding: .3rem .75rem;
+}
+
+/* ── TABLE ── */
+.table {
+  color: var(--text);
+  font-size: .88rem;
+  margin: 0;
+}
+.table thead th {
+  font-size: .72rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+  color: var(--gold);
+  border-bottom: 1px solid var(--gold-dim);
+  padding: .75rem 1rem;
+  background: transparent;
+}
+.table tbody tr {
+  border-bottom: 1px solid var(--border);
+  transition: background .15s;
+}
+.table tbody tr:hover { background: rgba(255,255,255,.03); }
+.table td {
+  padding: .75rem 1rem;
+  border: none;
+  vertical-align: middle;
+}
+
+/* ── MISC ── */
+.badge-cat {
+  background: rgba(201,168,76,.15);
+  color: var(--gold);
+  font-size: .7rem;
+  padding: .25rem .65rem;
+  border-radius: 20px;
+  font-weight: 500;
+}
+.subtotal   { color: var(--gold); font-weight: 600; }
+.empty-row  { text-align: center; padding: 3rem; color: var(--muted); }
